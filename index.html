@@ -56,14 +56,29 @@ svg.i{width:18px;height:18px;stroke:currentColor;stroke-width:1.6;stroke-linecap
 .bloque .muestra{display:block;text-align:center;font-size:200px;line-height:1.25;overflow:hidden}
 .cols{display:flex;gap:8px;margin:24px 0}.cols button{flex:1;height:160px;border-radius:99px}
 .herr{padding:0 24px}.herr>div{margin-top:12px}.herr article{display:flex;gap:12px;align-items:center;padding:18px 0;border-bottom:1px solid var(--div)}.herr a{flex:1}.herr .n{font-size:18px;line-height:1.4;margin-top:2px}.herr .guardar{width:44px;height:44px}
-.tabs{display:flex;gap:8px;margin:20px 8px 16px}.tabs .pill[aria-pressed=true]{border-color:#000}
+.ddr{margin-top:20px}.ddr .card-t{margin-top:4px}
+.tabs+.grilla{margin-top:16px}.tabs{display:flex;gap:8px;margin:20px 8px 16px}.tabs .pill[aria-pressed=true]{border-color:#000}
 .grilla{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 8px}.grilla .arte{aspect-ratio:4/5;border-radius:20px}.grilla .marca{font-size:26px}.grilla .txt{padding:10px 6px 0}.grilla .card-t{font-size:16px}
 .aviso{margin:64px 24px 0;color:var(--sec)}
 </style>
 <main id="hoy" class="vista">
-<header class="cab"><p class="chico" id="fecha">&nbsp;</p><h1 class="display">Hola michu!</h1></header>
+<style>
+#hoy{padding-top:0}
+.portada{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;text-align:center;padding:max(15svh,calc(48px + env(safe-area-inset-top))) 24px calc(44px + env(safe-area-inset-bottom));scroll-snap-align:start}
+.portada .display{margin-top:8px}.portada .aviso{margin:32px 0 0;max-width:280px}
+#dia{display:grid;justify-items:center;gap:clamp(28px,7svh,59px);margin-top:clamp(28px,7.4svh,64px)}
+#dia .arte{width:min(236px,34svh);aspect-ratio:1}#dia .muestra{font-size:120px}
+#dia .neg{padding:0 24px}
+.bajar{margin-top:auto;padding:24px 16px 12px}
+#inicio{padding-top:calc(40px + env(safe-area-inset-top));scroll-snap-align:start}
+#secciones>section:first-child{margin-top:0}
+@media(prefers-reduced-motion:no-preference){.suave{scroll-behavior:smooth}}
+</style>
+<header class="portada" id="portada"><p class="chico" id="fecha">&nbsp;</p><h1 class="display">Hola michu!</h1>
 <p class="aviso" id="estado" role="status">Buscando la edición de hoy…</p>
-<div id="secciones"></div>
+<div id="dia" hidden></div>
+<a class="chico bajar" href="#hoy" id="bajar" hidden>Scrolleá para ver en feed</a></header>
+<div id="inicio"><div id="secciones"></div></div>
 </main>
 
 <style>
@@ -101,14 +116,12 @@ svg.i{width:18px;height:18px;stroke:currentColor;stroke-width:1.6;stroke-linecap
 
 <style>
 .pie{position:fixed;left:0;right:0;bottom:calc(14px + env(safe-area-inset-bottom));display:grid;justify-items:center;gap:12px;pointer-events:none;z-index:2}.pie>*{pointer-events:auto}
-.cta{width:262px;height:56px;background:#000;color:var(--fondo);font-size:16px;gap:10px}
 .nav{display:flex;gap:4px;padding:8px;border-radius:99px;background:rgba(235,232,228,.62);-webkit-backdrop-filter:blur(16px) saturate(1.6);backdrop-filter:blur(16px) saturate(1.6);box-shadow:inset 0 0 0 1px rgba(255,255,255,.55),0 2px 10px rgba(0,0,0,.05)}
 .nav a{height:44px;padding:0 20px}.nav a[aria-current]{background:var(--fondo)}
 #toast{position:fixed;left:50%;top:calc(76px + env(safe-area-inset-top));white-space:nowrap;transform:translateX(-50%);background:#000;color:var(--fondo);padding:12px 18px;border-radius:99px;font-size:15px;z-index:3;max-width:90vw}
 </style>
 <div class="pie" id="pie">
-<a class="pill cta" id="cta" href="#scroll"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4l10 10h4M3 17h4l3-3M14 10l3-3h4M18 4l3 3-3 3M18 14l3 3-3 3"/></svg>Ver en modo scroll</a>
-<nav class="nav" aria-label="Principal"><a class="pill" href="#hoy">Hoy</a><a class="pill" href="#scroll">Scroll</a><a class="pill" href="#guardados">Guardados</a></nav>
+<nav class="nav" aria-label="Principal"><a class="pill" href="#hoy">Feed</a><a class="pill" href="#scroll">Scroll</a><a class="pill" href="#guardados">Guardados</a></nav>
 </div>
 <div id="toast" role="status" hidden></div>
 
@@ -166,18 +179,22 @@ function pintaHoy(){
   if(dos.children.length)S.append(dos);
   const he=[...de('herramienta'),...de('lectura')];
   if(he.length){const l=el('div');for(const it of he)l.append(el('article','',enlace(it,'',el('p','eti',it.tipo==='lectura'?'Para leer':texto(it.estudio)),el('h3','n',texto(it.titulo))),botonGuardar(it)));S.append(secc('herr',el('h2','secc','Herramientas'),l))}
-  const rs=de('red');
+  const rs=de('red'),cont=[];
   if(rs.length){const ps=[...new Set(rs.map(r=>texto(r.fuente)))];if(!ps.includes(red))red=ps[0];
     const t=el('div','tabs'),g=el('div','grilla');
     const g2=()=>{g.replaceChildren(...rs.filter(r=>r.fuente===red).map(mini));t.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.textContent===red))};
     for(const p of ps){const b=el('button','pill lin',p);b.onclick=()=>{red=p;g2()};t.append(b)}g2();
-    const h=el('h2','secc','En redes');h.style.padding='0 8px';S.append(secc('pad',h,t,g))}
+    t.hidden=ps.length<2;cont.push(t,g)}
+  // Acceso directo: ese sitio no permite lectura automática.
+  const d=enlace({url:'https://app.designerdailyreport.com/'},'bloque ddr',el('p','eti','Designer Daily Report'),el('h3','card-t','Ver sus publicaciones de hoy'));
+  const h=el('h2','secc','En redes');h.style.padding='0 8px';S.append(secc('pad',h,...cont,d));
 }
 function mini(it){const u=enlace(it,'',arte(it),el('span','txt',el('h3','card-t',texto(it.titulo)),el('p','chico',pie(it)||TIPOS[it.tipo][0])));const w=el('article','bcard',u,botonGuardar(it));w.style.width='auto';w.firstChild.firstChild.style.height='auto';return w}
 
-function mezclar(){const a=(ed?.items||[]).filter(i=>TIPOS[i.tipo]);const antes=orden[0]?.id;let mejor=a.slice(),min=1e9;
+function mezclar(primero){const a=(ed?.items||[]).filter(i=>TIPOS[i.tipo]);const antes=orden[0]?.id;let mejor=a.slice(),min=1e9;
   for(let t=0;t<300&&min>0;t++){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}
-    let p=a.length>1&&a[0].id===antes?1:0;for(let i=1;i<a.length;i++)if(a[i].tipo===a[i-1].tipo)p+=2;if(p<min){min=p;mejor=a.slice()}}
+    if(primero){const k=a.findIndex(i=>i.id===primero);if(k>0)[a[0],a[k]]=[a[k],a[0]]}
+    let p=!primero&&a.length>1&&a[0].id===antes?1:0;for(let i=1;i<a.length;i++)if(a[i].tipo===a[i-1].tipo)p+=2;if(p<min){min=p;mejor=a.slice()}}
   orden=mejor;pintaScroll()}
 function pintaScroll(){const F=$('feed');F.replaceChildren(...orden.map((it,k)=>{
   const t=it.tipo;let accion;
@@ -192,18 +209,29 @@ function pintaGuardados(){
   $('carpetas').replaceChildren(...CARPETAS.map(([id,n])=>{const u=enCarpeta(id).slice(0,2),h=k=>el('span','hoja',u[k]?arte(u[k]):null),a=el('a','carpeta',h(1),h(0),el('div','',el('b','',n),el('span','eti',String(enCarpeta(id).length))));a.href='#carpeta-'+id;return a}));
   const id=location.hash.replace('#carpeta-',''),c=CARPETAS.find(x=>x[0]===id);
   if(c){const l=enCarpeta(id);$('cnombre').textContent=c[1];$('cvacia').textContent=l.length?'':'Todavía no guardaste nada acá. Tocá el marcador en cualquier tarjeta.';$('citems').replaceChildren(...l.map(mini))}}
+let vista='hoy',enPortada=true;
+// La barra aparece recién al bajar de la portada.
+const barra=()=>{$('pie').hidden=vista==='scroll'||(vista==='hoy'&&enPortada)};
+new IntersectionObserver(e=>{enPortada=e[0].isIntersecting;barra()},{threshold:.5}).observe($('portada'));
+const delDia=()=>de('branding').find(i=>i.foto||i.img)||de('branding')[0]||ed?.items?.[0];
+function pintaDia(){const it=delDia();if(!it)return;
+  const f=el('a','',arte(it)),b=el('a','pill neg','Mirá lo que hay de nuevo hoy');f.setAttribute('aria-label','Branding del día: '+texto(it.titulo));
+  for(const a of [f,b]){a.href='#scroll';a.onclick=()=>mezclar(it.id)}
+  $('dia').replaceChildren(f,b);$('dia').hidden=$('bajar').hidden=false}
 function ruta(){
   const h=location.hash.slice(1),v=h==='scroll'?'scroll':h==='guardados'?'guardados':CARPETAS.some(c=>'carpeta-'+c[0]===h)?'carpeta':'hoy';
   for(const x of ['hoy','scroll','guardados','carpeta'])$(x).hidden=x!==v;
-  $('pie').hidden=v==='scroll';$('cta').hidden=v!=='hoy';
+  vista=v;barra();document.documentElement.style.scrollSnapType=v==='hoy'?'y proximity':'';
   document.querySelectorAll('.nav a').forEach(a=>{if(a.hash==='#'+(v==='carpeta'?'guardados':v))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   if(v==='guardados'||v==='carpeta')pintaGuardados();
   if(v==='scroll'){if(!orden.length)mezclar();$('feed').focus({preventScroll:true})}
-  scrollTo(0,0)}
-function edicion(d){ed=d;$('estado').hidden=true;
+  if(h==='hoy')$('inicio').scrollIntoView();else scrollTo(0,0)}
+function edicion(d){const otra=ed&&ed.fecha!==d.fecha;ed=d;$('estado').hidden=true;
   const [y,m,dd]=texto(d.fecha).split('-').map(Number);const f=new Date(y,m-1,dd).toLocaleDateString('es-AR',{weekday:'long',day:'numeric',month:'long'}).replace(',','');
-  $('fecha').textContent=f[0].toUpperCase()+f.slice(1);pintaHoy();mezclar()}
-$('mezclar').onclick=mezclar;addEventListener('hashchange',ruta);pintaGuardados();ruta();
+  $('fecha').textContent=f[0].toUpperCase()+f.slice(1);pintaHoy();pintaDia();mezclar(delDia()?.id);if(otra){history.replaceState(null,'',location.pathname);ruta()}}
+$('mezclar').onclick=()=>mezclar();
+for(const a of document.querySelectorAll('a[href="#hoy"]'))a.addEventListener('click',e=>{if(vista!=='hoy')return;e.preventDefault();history.replaceState(null,'','#hoy');document.documentElement.classList.add('suave');$('inicio').scrollIntoView();setTimeout(()=>document.documentElement.classList.remove('suave'),900)});
+addEventListener('hashchange',ruta);pintaGuardados();ruta();
 
 // Fuera de Claude: ediciones en datos/ y guardados en este teléfono.
 async function propia(){
