@@ -2,6 +2,17 @@
  "fecha": "2026-12-31",
  "items": [
   {
+   "id": "piropo-oveja-remi",
+   "tipo": "branding",
+   "titulo": "Piropo, una salsa picante argentina con colmillos",
+   "bajada": "Oveja & Remi cambió llamas y calaveras por una boca que gotea salsa y letras negras enormes que envuelven el frasco.",
+   "marca": "Piropo",
+   "estudio": "Oveja & Remi",
+   "fuente": "Abduzeedo",
+   "url": "https://abduzeedo.com/piropo-hot-sauce-expressive-packaging-design-oveja-remi",
+   "foto": "https://cms.abduzeedo.com/sites/default/files/originals/hero_piropo-hot-sauce-packaging-oveja-remi.jpg"
+  },
+  {
    "id": "palladinos-crown-creative",
    "tipo": "branding",
    "titulo": "Palladino’s, un steakhouse con aire de Grand Central",
@@ -11,6 +22,17 @@
    "fuente": "Design Week",
    "url": "https://www.designweek.co.uk/crown-creative-looks-to-grand-central-architecture-for-palladinos-brand-identity/",
    "foto": "https://www.designweek.co.uk/content/uploads/2026/12/PALLADINOS_CASESTUDY_PREXPORTS08-1024x576.png"
+  },
+  {
+   "id": "casa-macha-saint-urbain",
+   "tipo": "branding",
+   "titulo": "Casa Macha hizo su logo volcando aceite picante",
+   "bajada": "Saint-Urbain lo tiró sobre un escritorio y de ahí salió la letra chorreada. La mascota es un chupacabras con cuchara.",
+   "marca": "Casa Macha",
+   "estudio": "Saint-Urbain",
+   "fuente": "Creative Boom",
+   "url": "https://www.creativeboom.com/news/how-saint-urbain-made-a-logo-by-pouring-chilli-oil-onto-a-desk/",
+   "foto": "https://media.creativeboom.com/52e273c1-cca8-437d-be2f-73c3bfad66af/conversions/e5293bf80047c740d8c5809924bb2f28feb5497b-medium.webp"
   },
   {
    "id": "clara-porset",
@@ -47,6 +69,17 @@
    "url": "https://ideogram.ai/models/ideogram-4.6-layerize/",
    "cta": "Ver novedad",
    "foto": "https://storage.googleapis.com/ideogram-static/website/images/ba16d402d8d0b906.jpeg"
+  },
+  {
+   "id": "jitter-antes-y-despues",
+   "tipo": "herramienta",
+   "titulo": "Jitter suma plantillas de antes y después",
+   "bajada": "Barridos, pantallas partidas y sliders para mostrar un rebranding en un reel o un case study.",
+   "marca": "Jitter",
+   "estudio": "Jitter",
+   "fuente": "Jitter",
+   "url": "https://jitter.video/changelog/2026-12-29-before-and-after-templates",
+   "cta": "Ver novedad"
   },
   {
    "id": "bcl-solicitors-someone",
