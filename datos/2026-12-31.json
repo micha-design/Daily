@@ -57,7 +57,9 @@
    "estudio": "SomeOne",
    "fuente": "Logo-Designer.co",
    "url": "https://www.logo-designer.co/bcl-solicitors-launches-new-logo-design-and-branding-with-design-by-someone/",
-   "foto": "https://www.logo-designer.co/storage/2026/12/2026-bcl-solicitors-new-logo-design-branding-by-someone.png"
+   "foto": "https://www.logo-designer.co/storage/2026/12/2026-bcl-solicitors-new-logo-design-branding-by-someone.png",
+   "ajuste": "contain",
+   "fondo": "#0C1A1A"
   },
   {
    "id": "bricolage-grotesque",

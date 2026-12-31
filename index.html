@@ -131,7 +131,7 @@ function muestra(it){const f=texto(it.arte?.fuente).replace(/[^\w \-]/g,'');cons
 function arte(it){
   const d=el('div','arte'),a=it.arte||{};
   const src=/^[\w-]+$/.test(it.img||'')?'/_blob/'+it.img:link(it.foto);
-  if(src){const i=el('img',it.ajuste==='contain'?'contain':'');i.referrerPolicy='no-referrer';i.alt='Imagen de '+texto(it.titulo);i.onerror=()=>i.replaceWith(marca(it));i.src=src;d.append(i)}
+  if(src){const i=el('img',it.ajuste==='contain'?'contain':'');i.referrerPolicy='no-referrer';if(it.ajuste==='contain'&&it.fondo)i.style.background=hex(it.fondo);i.alt='Imagen de '+texto(it.titulo);i.onerror=()=>i.replaceWith(marca(it));i.src=src;d.append(i)}
   else if(it.tipo==='tipografia')d.append(muestra(it));
   else if(it.tipo==='paleta')for(const c of (it.colores||[]).slice(0,5)){const b=el('span','barra');b.style.background=hex(c);d.append(b)}
   else if(typeof a.svg==='string'&&a.svg.startsWith('<svg')){const i=el('img');i.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(a.svg);i.alt='';d.append(i)}

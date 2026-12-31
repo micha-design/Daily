@@ -33,6 +33,9 @@ for i in ed.get("items", []):
     if i.get("foto") and not i["foto"].startswith("https://"): err.append(f"{n}: la foto no es https")
     if i.get("tipo") == "paleta" and not all(re.fullmatch(r"#[0-9A-Fa-f]{6}", c) for c in i.get("colores") or ["x"]): err.append(f"{n}: colores inválidos")
     if i.get("tipo") == "branding" and not i.get("foto"): print(f"aviso: {n} no tiene foto")
+for i in ed.get("items", []):
+    if i.get("foto") and i.get("ajuste") != "contain":
+        print(f'revisar: {i["id"]}: la app recorta la foto en vertical. Si es un logo o texto sobre fondo liso, poné "ajuste":"contain" y "fondo":"#RRGGBB" con el color de ese fondo.')
 if not ed.get("items"): err.append("la edición está vacía")
 if err:
     sys.exit("NO SE PUBLICA:\n- " + "\n- ".join(err))
