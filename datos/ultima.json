@@ -1,155 +1,100 @@
 {
- "fecha": "2026-12-30",
+ "fecha": "2026-12-31",
  "items": [
   {
-   "id": "thredy-unfound",
+   "id": "palladinos-crown-creative",
    "tipo": "branding",
-   "titulo": "Thredy saca el hilo dental del baño",
-   "bajada": "Unfound lo llevó a cenas y salidas con rosa fuerte, mucho blanco y la tipografía Geist.",
-   "estudio": "Unfound",
-   "fuente": "The Brand Identity",
-   "url": "https://the-brandidentity.com/project/unfound-takes-oral-health-brand-thredy-out-of-the-bathroom-cabinet",
-   "marca": "Thredy",
-   "foto": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/unfound-takes-oral-health-brand-thredy-out-of-the-bathroom-cabinet/Thredy-Unfound-Studio-01.jpg"
+   "titulo": "Palladino’s, un steakhouse con aire de Grand Central",
+   "bajada": "El escudo cruza un menú de 1918 con la placa de la policía de Nueva York. Sigue en menús, posavasos y pañuelos.",
+   "marca": "Palladino’s",
+   "estudio": "Crown Creative",
+   "fuente": "Design Week",
+   "url": "https://www.designweek.co.uk/crown-creative-looks-to-grand-central-architecture-for-palladinos-brand-identity/",
+   "foto": "https://www.designweek.co.uk/content/uploads/2026/12/PALLADINOS_CASESTUDY_PREXPORTS08-1024x576.png"
   },
   {
-   "id": "figma-agente-dic-2026",
+   "id": "clara-porset",
+   "tipo": "disenador",
+   "titulo": "Clara Porset",
+   "bajada": "Cubana y pionera del mueble moderno en México: reinventó el butaque con fibras tejidas. Matanzas, 1895 – Ciudad de México, 1981.",
+   "fuente": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Clara_Porset",
+   "cta": "Conocer su historia",
+   "arte": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 560\" preserveAspectRatio=\"xMidYMid slice\" fill=\"none\"><rect width=\"358\" height=\"560\" fill=\"#F5F3F1\"/><path d=\"M70 96C58 250 92 330 64 430\" stroke=\"#C98A4B\" stroke-width=\"17\"/><path d=\"M96 96C84 250 118 330 90 430\" stroke=\"#E3BE86\" stroke-width=\"17\"/><path d=\"M122 96C110 250 144 330 116 430\" stroke=\"#C98A4B\" stroke-width=\"17\"/><path d=\"M148 96C136 250 170 330 142 430\" stroke=\"#B5532F\" stroke-width=\"17\"/><path d=\"M174 96C162 250 196 330 168 430\" stroke=\"#C98A4B\" stroke-width=\"17\"/><path d=\"M200 96C188 250 222 330 194 430\" stroke=\"#E3BE86\" stroke-width=\"17\"/><path d=\"M226 96C214 250 248 330 220 430\" stroke=\"#C98A4B\" stroke-width=\"17\"/><path d=\"M252 96C240 250 274 330 246 430\" stroke=\"#E3BE86\" stroke-width=\"17\"/><path d=\"M56 130C130 156 210 156 292 130\" stroke=\"#F5F3F1\" stroke-width=\"5\"/><path d=\"M56 164C130 190 210 190 292 164\" stroke=\"#F5F3F1\" stroke-width=\"5\"/><path d=\"M56 198C130 224 210 224 292 198\" stroke=\"#F5F3F1\" stroke-width=\"5\"/><path d=\"M56 232C130 258 210 258 292 232\" stroke=\"#F5F3F1\" stroke-width=\"5\"/><path d=\"M56 266C130 292 210 292 292 266\" stroke=\"#F5F3F1\" stroke-width=\"5\"/><path d=\"M56 300C130 326 210 326 292 300\" stroke=\"#F5F3F1\" stroke-width=\"5\"/><path d=\"M56 334C130 360 210 360 292 334\" stroke=\"#F5F3F1\" stroke-width=\"5\"/><path d=\"M56 368C130 394 210 394 292 368\" stroke=\"#F5F3F1\" stroke-width=\"5\"/><path d=\"M56 402C130 428 210 428 292 402\" stroke=\"#F5F3F1\" stroke-width=\"5\"/><path d=\"M36 78H320\" stroke=\"#4A2A1A\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M36 436H320\" stroke=\"#4A2A1A\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M44 520C110 452 248 452 314 520\" stroke=\"#4A2A1A\" stroke-width=\"16\" stroke-linecap=\"round\"/></svg>"
+   }
+  },
+  {
+   "id": "american-optical-helms",
+   "tipo": "branding",
+   "titulo": "American Optical, anteojos desde 1833, se renueva",
+   "bajada": "Helms Workshop rehízo logo, voz e identidad de la marca, que volvió a fabricar cerca de Chicago.",
+   "marca": "AO",
+   "estudio": "Helms Workshop",
+   "fuente": "Helms Workshop",
+   "url": "https://helmsworkshop.com/work/american-optical",
+   "cta": "Ver proyecto",
+   "foto": "https://helms-workshop.transforms.svdcdn.com/production/general/Clients/American-Optical/AMO_Hero.png?w=1200&h=630&q=82&auto=format&fit=crop&dm=1788898308&s=a1d6e9e964dd7cf6e74672f42e15973a"
+  },
+  {
+   "id": "ideogram-46-layerize",
    "tipo": "herramienta",
-   "titulo": "El agente de Figma suma efecto vidrio y edita desde comentarios",
-   "bajada": "Son parte de ocho mejoras de diciembre. También podés encolar pedidos y darle un video de referencia.",
-   "estudio": "Figma",
-   "fuente": "Figma",
-   "url": "https://www.figma.com/release-notes/",
+   "titulo": "Ideogram separa una imagen plana en capas",
+   "bajada": "Divide productos, textos y fondo, y completa lo tapado. Sirve para animar o adaptar una pieza sin el original.",
+   "marca": "Ideogram",
+   "estudio": "Ideogram",
+   "fuente": "Ideogram",
+   "url": "https://ideogram.ai/models/ideogram-4.6-layerize/",
    "cta": "Ver novedad",
-   "marca": "Figma"
+   "foto": "https://storage.googleapis.com/ideogram-static/website/images/ba16d402d8d0b906.jpeg"
   },
   {
-   "id": "instrument-serif",
+   "id": "bcl-solicitors-someone",
+   "tipo": "branding",
+   "titulo": "BCL, un estudio de abogados que se inspira en cactus",
+   "bajada": "SomeOne cambió el cian por verde inglés y sumó un monograma propio y plantas del desierto.",
+   "marca": "BCL",
+   "estudio": "SomeOne",
+   "fuente": "Logo-Designer.co",
+   "url": "https://www.logo-designer.co/bcl-solicitors-launches-new-logo-design-and-branding-with-design-by-someone/",
+   "foto": "https://www.logo-designer.co/storage/2026/12/2026-bcl-solicitors-new-logo-design-branding-by-someone.png"
+  },
+  {
+   "id": "bricolage-grotesque",
    "tipo": "tipografia",
-   "titulo": "Instrument Serif",
-   "bajada": "Condensada y elegante, para titulares grandes. Gratis en Google Fonts.",
+   "titulo": "Bricolage Grotesque",
+   "bajada": "Una sans con carácter y detalles irregulares. Va bien en titulares grandes y portadas de case studies.",
    "fuente": "Gratis en Google Fonts",
-   "url": "https://fonts.google.com/specimen/Instrument+Serif",
+   "url": "https://fonts.google.com/specimen/Bricolage+Grotesque",
    "cta": "Ver la fuente",
    "arte": {
-    "fuente": "Instrument Serif",
+    "fuente": "Bricolage Grotesque",
     "muestra": "Ag"
    }
   },
   {
-   "id": "gob-walk-a-thought",
-   "tipo": "branding",
-   "titulo": "Gob, tapones para oídos entre lo viejo y lo nuevo",
-   "bajada": "Walk A Thought usó una gama de azules y tres óvalos como marca.",
-   "estudio": "Walk A Thought",
-   "fuente": "The Brand Identity",
-   "url": "https://the-brandidentity.com/project/old-meets-new-in-walk-a-thoughts-identity-for-earplug-brand-gob",
-   "marca": "Gob",
-   "foto": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/old-meets-new-in-walk-a-thoughts-identity-for-earplug-brand-gob/GOB-Walk-A-Thought-01.jpg"
-  },
-  {
-   "id": "massimo-vignelli",
-   "tipo": "disenador",
-   "titulo": "Massimo Vignelli",
-   "bajada": "En 1972 convirtió el subte de Nueva York en un diagrama de líneas de color. También hizo el logo de American Airlines. Milán, 1931 – Nueva York, 2014.",
-   "fuente": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Massimo_Vignelli",
-   "cta": "Conocer su historia",
-   "arte": {
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 560\" preserveAspectRatio=\"xMidYMid slice\" fill=\"none\"><rect width=\"358\" height=\"560\" fill=\"#F5F3F1\"/><path d=\"M-10 207H368\" stroke=\"#FF4704\" stroke-width=\"14\"/><path d=\"M-81 -20L519 580\" stroke=\"#0447FF\" stroke-width=\"14\"/><path d=\"M-10 353H368\" stroke=\"#000\" stroke-width=\"14\"/><circle cx=\"146\" cy=\"207\" r=\"11\" fill=\"#FDFCFC\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"292\" cy=\"353\" r=\"11\" fill=\"#FDFCFC\" stroke=\"#000\" stroke-width=\"3\"/></svg>"
-   }
-  },
-  {
-   "id": "spellbook-area17",
-   "tipo": "branding",
-   "titulo": "Spellbook lleva la gótica a los contratos",
-   "bajada": "AREA 17 mezcló una sans neutra, una gótica a medida y un verde vibrante.",
-   "estudio": "AREA 17",
-   "fuente": "The Brand Identity",
-   "url": "https://the-brandidentity.com/project/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity",
-   "marca": "Spellbook",
-   "foto": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/Spellbook-AREA-17-01.jpg"
-  },
-  {
-   "id": "paleta-tinta-cobalto-brasa",
+   "id": "paleta-medianoche-perla-oro",
    "tipo": "paleta",
-   "titulo": "Tinta, cobalto y brasa",
-   "bajada": "Dos acentos fuertes sobre negro.",
+   "titulo": "Medianoche, celeste, perla y oro",
+   "bajada": "Interpretación libre de los azules, la crema y el dorado de Palladino’s.",
    "colores": [
-    "#000000",
-    "#0447FF",
-    "#A9C2FF",
-    "#FF4704"
+    "#101B3B",
+    "#5B7391",
+    "#B5CDE3",
+    "#F3EADB",
+    "#C29A4B"
    ]
   },
   {
-   "id": "aws-koto",
-   "tipo": "branding",
-   "titulo": "AWS estrena logo e identidad",
-   "bajada": "El rediseño es de Koto. Brand New lo reseñó el 17 de diciembre.",
-   "estudio": "Koto",
-   "fuente": "Brand New",
-   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_aws_by_koto.php",
-   "marca": "AWS",
-   "foto": "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/12/aws_logo_before_after.png",
-   "ajuste": "contain"
-  },
-  {
-   "id": "framer-carousel",
-   "tipo": "herramienta",
-   "titulo": "Framer ya arma carruseles sin código",
-   "bajada": "Convierte cualquier grupo en un carrusel con arrastre y navegación propia. Sirve para portfolios y case studies.",
-   "estudio": "Framer",
-   "fuente": "Framer",
-   "url": "https://www.framer.com/updates/carousel-effect",
-   "cta": "Ver novedad",
-   "marca": "Framer",
-   "foto": "https://framerusercontent.com/images/9ABuRh7sHozOYXEJP7OHbD0G0.webp?width=2048&height=1150"
-  },
-  {
-   "id": "krafton-further",
-   "tipo": "branding",
-   "titulo": "KRAFTON renueva su identidad",
-   "bajada": "Logo e identidad nuevos, a cargo del estudio Further.",
-   "estudio": "Further",
-   "fuente": "Brand New",
-   "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_krafton_by_further.php",
-   "marca": "KRAFTON",
-   "foto": "https://www.underconsideration.com/brandnew/wp/wp-content/uploads/2026/12/krafton_logo_before_after.png",
-   "ajuste": "contain"
-  },
-  {
-   "id": "guia-premios-clip",
+   "id": "design-week-12-proyectos-2026",
    "tipo": "lectura",
-   "titulo": "Cómo destacar tu trabajo en premios creativos",
-   "bajada": "Una guía de Creative Lives in Progress para presentar mejor tus proyectos.",
-   "fuente": "Creative Lives in Progress",
-   "url": "https://creativelivesinprogress.com/articles/a-guide-to-entering-creative-awards",
-   "cta": "Leer guía",
-   "marca": "Premios",
-   "foto": "https://cdn.sanity.io/images/5i9o5j41/production/a90702308bfd5db8c9a851a144b9f1a279e544b0-2400x1260.png?w=1200&h=630&q=80&auto=format&dpr=2"
-  },
-  {
-   "id": "deep-brand-brothers",
-   "tipo": "red",
-   "titulo": "Deep, un logo variable para una tostadora de café",
-   "bajada": "Brand Brothers armó un logotipo que cambia por capas. Entró en lo mejor de Behance el 15 de diciembre.",
-   "estudio": "Brand Brothers",
-   "fuente": "Behance",
-   "url": "https://www.behance.net/gallery/259767335/Deep-Brand-identity",
-   "cta": "Ver proyecto",
-   "marca": "Deep"
-  },
-  {
-   "id": "dribbble-select-2026",
-   "tipo": "red",
-   "titulo": "Lo mejor de 2026 según Dribbble",
-   "bajada": "La selección anual de Dribbble Select, con trabajos de agencias.",
-   "estudio": "Dribbble Select",
-   "fuente": "Dribbble",
-   "url": "https://content-hub.dribbble.com/?p=1629",
+   "titulo": "12 proyectos de 2026 que obligan a mirar dos veces",
+   "bajada": "Design Week repasa el año: KFC, Apple Music, Hiut y un logo hecho con las curvas de los ríos del Amazonas.",
+   "marca": "Lo mejor",
+   "fuente": "Design Week",
+   "url": "https://www.designweek.co.uk/12-design-projects-from-2026-that-made-us-look-twice/",
    "cta": "Ver selección",
-   "marca": "Dribbble"
+   "foto": "https://www.designweek.co.uk/content/uploads/2026/10/KitStudio_EXFStudio_Press_09-1024x576.gif"
   }
  ]
 }
