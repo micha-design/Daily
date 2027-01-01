@@ -1,135 +1,98 @@
 {
- "fecha": "2026-12-31",
+ "fecha": "2027-01-01",
  "items": [
   {
-   "id": "piropo-oveja-remi",
+   "id": "luso-bulletproof",
    "tipo": "branding",
-   "titulo": "Piropo, una salsa picante argentina con colmillos",
-   "bajada": "Oveja & Remi cambió llamas y calaveras por una boca que gotea salsa y letras negras enormes que envuelven el frasco.",
-   "marca": "Piropo",
-   "estudio": "Oveja & Remi",
+   "titulo": "Luso, agua portuguesa con aire de editorial de moda",
+   "bajada": "Bulletproof agrandó a Pureza, la figura histórica de la marca, y la llevó a vidrio en relieve, sellos y un 1852 rojo enorme.",
+   "marca": "Luso",
+   "estudio": "Bulletproof",
+   "fuente": "BP&O",
+   "url": "https://bpando.org/2026/12/31/bulletproof-luso-portuguese-water-brand-heritage-topless-classy/",
+   "foto": "https://bpando.org/wp-content/uploads/luso-bulletproof-glass-bottles.webp"
+  },
+  {
+   "id": "ojala-wedge",
+   "tipo": "branding",
+   "titulo": "Ojala, comida congelada pintada por un rotulista",
+   "bajada": "Wedge convocó a Giovanni Bautista, rotulista mexicano de tercera generación, para pintar a mano cada nombre y cada plato.",
+   "marca": "Ojala",
+   "estudio": "Wedge",
    "fuente": "Abduzeedo",
-   "url": "https://abduzeedo.com/piropo-hot-sauce-expressive-packaging-design-oveja-remi",
-   "foto": "https://cms.abduzeedo.com/sites/default/files/originals/hero_piropo-hot-sauce-packaging-oveja-remi.jpg"
+   "url": "https://abduzeedo.com/ojala-hand-painted-street-food-brand-identity-wedge",
+   "foto": "https://cms.abduzeedo.com/sites/default/files/originals/hero_illustration-type-wedge-s-ojala-packaging-was-it-s-nice-that.jpg"
   },
   {
-   "id": "palladinos-crown-creative",
+   "id": "graze-studio-nari",
    "tipo": "branding",
-   "titulo": "Palladino’s, un steakhouse con aire de Grand Central",
-   "bajada": "El escudo cruza un menú de 1918 con la placa de la policía de Nueva York. Sigue en menús, posavasos y pañuelos.",
-   "marca": "Palladino’s",
-   "estudio": "Crown Creative",
-   "fuente": "Design Week",
-   "url": "https://www.designweek.co.uk/crown-creative-looks-to-grand-central-architecture-for-palladinos-brand-identity/",
-   "foto": "https://www.designweek.co.uk/content/uploads/2026/12/PALLADINOS_CASESTUDY_PREXPORTS08-1024x576.png"
+   "titulo": "Graze piensa, vos comés: snacks con nueva identidad",
+   "bajada": "Studio Nari engordó el logo, sumó a Sheepy, un símbolo geométrico, y le dio a cada sabor un tono claro y uno oscuro.",
+   "marca": "Graze",
+   "estudio": "Studio Nari",
+   "fuente": "BP&O",
+   "url": "https://bpando.org/2026/12/29/we-think-you-eat-studio-nari-snack-brand-graze/",
+   "foto": "https://bpando.org/wp-content/uploads/studio-nari-graze-brand-identity-design-bpo-review-packaging.webp"
   },
   {
-   "id": "casa-macha-saint-urbain",
-   "tipo": "branding",
-   "titulo": "Casa Macha hizo su logo volcando aceite picante",
-   "bajada": "Saint-Urbain lo tiró sobre un escritorio y de ahí salió la letra chorreada. La mascota es un chupacabras con cuchara.",
-   "marca": "Casa Macha",
-   "estudio": "Saint-Urbain",
-   "fuente": "Creative Boom",
-   "url": "https://www.creativeboom.com/news/how-saint-urbain-made-a-logo-by-pouring-chilli-oil-onto-a-desk/",
-   "foto": "https://media.creativeboom.com/52e273c1-cca8-437d-be2f-73c3bfad66af/conversions/e5293bf80047c740d8c5809924bb2f28feb5497b-medium.webp"
-  },
-  {
-   "id": "clara-porset",
+   "id": "lina-bo-bardi",
    "tipo": "disenador",
-   "titulo": "Clara Porset",
-   "bajada": "Cubana y pionera del mueble moderno en México: reinventó el butaque con fibras tejidas. Matanzas, 1895 – Ciudad de México, 1981.",
+   "titulo": "Lina Bo Bardi",
+   "bajada": "Nacida en Italia, hizo en Brasil el MASP, el SESC Pompéia y la silla Bowl. Roma, 1914 – São Paulo, 1992.",
    "fuente": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Clara_Porset",
+   "url": "https://en.wikipedia.org/wiki/Lina_Bo_Bardi",
    "cta": "Conocer su historia",
    "arte": {
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 560\" preserveAspectRatio=\"xMidYMid slice\" fill=\"none\"><rect width=\"358\" height=\"560\" fill=\"#F5F3F1\"/><path d=\"M70 96C58 250 92 330 64 430\" stroke=\"#C98A4B\" stroke-width=\"17\"/><path d=\"M96 96C84 250 118 330 90 430\" stroke=\"#E3BE86\" stroke-width=\"17\"/><path d=\"M122 96C110 250 144 330 116 430\" stroke=\"#C98A4B\" stroke-width=\"17\"/><path d=\"M148 96C136 250 170 330 142 430\" stroke=\"#B5532F\" stroke-width=\"17\"/><path d=\"M174 96C162 250 196 330 168 430\" stroke=\"#C98A4B\" stroke-width=\"17\"/><path d=\"M200 96C188 250 222 330 194 430\" stroke=\"#E3BE86\" stroke-width=\"17\"/><path d=\"M226 96C214 250 248 330 220 430\" stroke=\"#C98A4B\" stroke-width=\"17\"/><path d=\"M252 96C240 250 274 330 246 430\" stroke=\"#E3BE86\" stroke-width=\"17\"/><path d=\"M56 130C130 156 210 156 292 130\" stroke=\"#F5F3F1\" stroke-width=\"5\"/><path d=\"M56 164C130 190 210 190 292 164\" stroke=\"#F5F3F1\" stroke-width=\"5\"/><path d=\"M56 198C130 224 210 224 292 198\" stroke=\"#F5F3F1\" stroke-width=\"5\"/><path d=\"M56 232C130 258 210 258 292 232\" stroke=\"#F5F3F1\" stroke-width=\"5\"/><path d=\"M56 266C130 292 210 292 292 266\" stroke=\"#F5F3F1\" stroke-width=\"5\"/><path d=\"M56 300C130 326 210 326 292 300\" stroke=\"#F5F3F1\" stroke-width=\"5\"/><path d=\"M56 334C130 360 210 360 292 334\" stroke=\"#F5F3F1\" stroke-width=\"5\"/><path d=\"M56 368C130 394 210 394 292 368\" stroke=\"#F5F3F1\" stroke-width=\"5\"/><path d=\"M56 402C130 428 210 428 292 402\" stroke=\"#F5F3F1\" stroke-width=\"5\"/><path d=\"M36 78H320\" stroke=\"#4A2A1A\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M36 436H320\" stroke=\"#4A2A1A\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M44 520C110 452 248 452 314 520\" stroke=\"#4A2A1A\" stroke-width=\"16\" stroke-linecap=\"round\"/></svg>"
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 560\" preserveAspectRatio=\"xMidYMid slice\" fill=\"none\"><rect width=\"358\" height=\"560\" fill=\"#F5F3F1\"/><path d=\"M40 60H190V210H40Z\" fill=\"#C8321F\"/><path d=\"M190 60A150 150 0 0 1 190 210Z\" fill=\"#E9B44C\"/><path d=\"M190 60H318V210A128 150 0 0 1 190 60Z\" fill=\"#1F5B45\"/><path d=\"M40 210C40 300 100 350 190 350V210Z\" fill=\"#8FB59A\"/><path d=\"M190 210H318V350H190Z\" fill=\"#B9B2A7\"/><path d=\"M190 350C190 270 240 210 318 210V350Z\" fill=\"#1F5B45\"/><path d=\"M190 350L318 210\" stroke=\"#F5F3F1\" stroke-width=\"5\"/><path d=\"M40 350H190V500H40Z\" fill=\"#1C1B1A\"/><path d=\"M40 500C60 410 120 360 190 350C185 430 130 490 40 500Z\" fill=\"#E9B44C\"/><path d=\"M40 500L190 350\" stroke=\"#1C1B1A\" stroke-width=\"5\"/><path d=\"M190 350H318V500H190Z\" fill=\"#C8321F\"/><path d=\"M214 350V500M244 350V500M274 350V500M304 350V500\" stroke=\"#F5F3F1\" stroke-width=\"7\"/></svg>"
    }
   },
   {
-   "id": "american-optical-helms",
-   "tipo": "branding",
-   "titulo": "American Optical, anteojos desde 1833, se renueva",
-   "bajada": "Helms Workshop rehízo logo, voz e identidad de la marca, que volvió a fabricar cerca de Chicago.",
-   "marca": "AO",
-   "estudio": "Helms Workshop",
-   "fuente": "Helms Workshop",
-   "url": "https://helmsworkshop.com/work/american-optical",
-   "cta": "Ver proyecto",
-   "foto": "https://helms-workshop.transforms.svdcdn.com/production/general/Clients/American-Optical/AMO_Hero.png?w=1200&h=630&q=82&auto=format&fit=crop&dm=1788898308&s=a1d6e9e964dd7cf6e74672f42e15973a"
-  },
-  {
-   "id": "ideogram-46-layerize",
+   "id": "ideogram-canvas",
    "tipo": "herramienta",
-   "titulo": "Ideogram separa una imagen plana en capas",
-   "bajada": "Divide productos, textos y fondo, y completa lo tapado. Sirve para animar o adaptar una pieza sin el original.",
+   "titulo": "Ideogram Canvas conecta imagen, video y 3D",
+   "bajada": "Encadena modelos en un lienzo de nodos. Sirve para reusar un flujo y sacar variantes de una pieza en varios formatos.",
    "marca": "Ideogram",
    "estudio": "Ideogram",
-   "fuente": "Ideogram",
-   "url": "https://ideogram.ai/models/ideogram-4.6-layerize/",
-   "cta": "Ver novedad",
-   "foto": "https://storage.googleapis.com/ideogram-static/website/images/ba16d402d8d0b906.jpeg"
-  },
-  {
-   "id": "jitter-antes-y-despues",
-   "tipo": "herramienta",
-   "titulo": "Jitter suma plantillas de antes y después",
-   "bajada": "Barridos, pantallas partidas y sliders para mostrar un rebranding en un reel o un case study.",
-   "marca": "Jitter",
-   "estudio": "Jitter",
-   "fuente": "Jitter",
-   "url": "https://jitter.video/changelog/2026-12-29-before-and-after-templates",
+   "fuente": "Dynamic Business",
+   "url": "https://dynamicbusiness.com/ai-tools/ideogram-canvas-for-visual-workflows.html",
    "cta": "Ver novedad"
   },
   {
-   "id": "bcl-solicitors-someone",
-   "tipo": "branding",
-   "titulo": "BCL, un estudio de abogados que se inspira en cactus",
-   "bajada": "SomeOne cambió el cian por verde inglés y sumó un monograma propio y plantas del desierto.",
-   "marca": "BCL",
-   "estudio": "SomeOne",
-   "fuente": "Logo-Designer.co",
-   "url": "https://www.logo-designer.co/bcl-solicitors-launches-new-logo-design-and-branding-with-design-by-someone/",
-   "foto": "https://www.logo-designer.co/storage/2026/12/2026-bcl-solicitors-new-logo-design-branding-by-someone.png",
-   "ajuste": "contain",
-   "fondo": "#0C1A1A"
-  },
-  {
-   "id": "bricolage-grotesque",
+   "id": "young-serif",
    "tipo": "tipografia",
-   "titulo": "Bricolage Grotesque",
-   "bajada": "Una sans con carácter y detalles irregulares. Va bien en titulares grandes y portadas de case studies.",
+   "titulo": "Young Serif",
+   "bajada": "Una serif pesada y cálida, de un solo peso. Va bien en títulos grandes, packaging y marcas de comida.",
    "fuente": "Gratis en Google Fonts",
-   "url": "https://fonts.google.com/specimen/Bricolage+Grotesque",
+   "url": "https://fonts.google.com/specimen/Young+Serif",
    "cta": "Ver la fuente",
    "arte": {
-    "fuente": "Bricolage Grotesque",
+    "fuente": "Young Serif",
     "muestra": "Ag"
    }
   },
   {
-   "id": "paleta-medianoche-perla-oro",
+   "id": "paleta-naranja-mostaza-borravino",
    "tipo": "paleta",
-   "titulo": "Medianoche, celeste, perla y oro",
-   "bajada": "Interpretación libre de los azules, la crema y el dorado de Palladino’s.",
+   "titulo": "Naranja, mostaza, borravino y rosa",
+   "bajada": "Los colores de la nueva identidad de Graze: cálidos, otoñales y con ganas de comer.",
    "colores": [
-    "#101B3B",
-    "#5B7391",
-    "#B5CDE3",
-    "#F3EADB",
-    "#C29A4B"
+    "#FA5F23",
+    "#F0C020",
+    "#9A1414",
+    "#E06080",
+    "#5E3E22"
    ]
   },
   {
-   "id": "design-week-12-proyectos-2026",
+   "id": "bpo-mejor-branding-2026",
    "tipo": "lectura",
-   "titulo": "12 proyectos de 2026 que obligan a mirar dos veces",
-   "bajada": "Design Week repasa el año: KFC, Apple Music, Hiut y un logo hecho con las curvas de los ríos del Amazonas.",
-   "marca": "Lo mejor",
-   "fuente": "Design Week",
-   "url": "https://www.designweek.co.uk/12-design-projects-from-2026-that-made-us-look-twice/",
+   "titulo": "Los diez brandings favoritos de BP&O en 2026",
+   "bajada": "Una selección para mirar con tiempo: Marblex de Koto, Gaptooth Soda de Saint Urbain y Oodles de Studio South, entre otros.",
+   "marca": "Top 10",
+   "fuente": "BP&O",
+   "url": "https://bpando.org/2026/12/30/best-branding-2026/",
    "cta": "Ver selección",
-   "foto": "https://www.designweek.co.uk/content/uploads/2026/10/KitStudio_EXFStudio_Press_09-1024x576.gif"
+   "foto": "https://bpando.org/wp-content/uploads/best-branding-of-2026-bpo-ten-favourites.jpg"
   }
  ]
 }
