@@ -1,13 +1,24 @@
-// Diagnóstico temporal: dice si los avisos pueden funcionar, sin datos privados.
-export async function GET() {
-  let paso = 'importar';
+// Diagnóstico temporal con un teléfono falso. Sin datos privados.
+import { Schedules } from '@vercel/schedules';
+import { generateVAPIDKeys } from 'web-push';
+import { activar, desactivar, estado, hoyEn, idDe, marcarVisto } from './_avisos.js';
+import * as avisos from './avisos.js';
+const endpoint = 'https://fcm.googleapis.com/fcm/send/prueba-daily', id = idDe(endpoint), zona = 'America/Argentina/Buenos_Aires';
+export async function GET(req) {
+  const r = {};
   try {
-    const a = await import('./_avisos.js');
-    paso = 'claves';
-    const k = await a.claves();
-    paso = 'cola'; await import('./enviar.js');
-    return Response.json({ ok: true, clave: k?.publicKey?.length ?? 0 });
-  } catch (e) {
-    return Response.json({ ok: false, paso, codigo: e?.code ?? null, estado: e?.status ?? null, mensaje: String(e?.message).slice(0, 300) });
-  }
+    const g = await avisos.GET(); r.ruta = [g.status, Object.keys(await g.json())];
+    if (req.url.includes('crear')) {
+      r.activar = await activar({ sub: { endpoint, keys: { p256dh: generateVAPIDKeys().publicKey, auth: 'AAAAAAAAAAAAAAAAAAAAAA' } }, zona, visto: '2026-12-30', racha: 2 });
+      r.visto = await marcarVisto(id, { visto: '2026-12-31', racha: 3 });
+      const e = await estado(id); r.leido = [e.visto, e.racha];
+      const l = (await Schedules.list({ namespace: 'daily', limit: 100 })).data.filter((s) => s.name.startsWith(id));
+      r.horarios = l.map((s) => [s.expression, s.timezone, s.state, s.nextRunAt ?? null]);
+      await Schedules.invoke({ name: `${id}-1430`, namespace: 'daily' }); r.disparado = hoyEn(zona);
+    } else if (req.url.includes('ver')) {
+      r.sigue = !!(await estado(id)); if (r.sigue) await desactivar(id);
+      r.quedan = (await Schedules.list({ namespace: 'daily', limit: 100 })).data.length;
+    }
+  } catch (e) { r.error = [e?.code ?? null, e?.status ?? null, String(e?.message).slice(0, 300)]; }
+  return Response.json(r);
 }
