@@ -2,7 +2,7 @@
 // como "payload" de sus horarios en Vercel Schedules.
 import { createHash } from 'node:crypto';
 import { Schedules } from '@vercel/schedules';
-import webpush from 'web-push';
+import { generateVAPIDKeys, sendNotification } from 'web-push';
 
 export const APP = 'https://daily-nu-six.vercel.app/';
 export const HORAS = ['1000', '1430', '1830', '2100'];
@@ -25,7 +25,7 @@ export async function claves() {
   const ya = await leer('claves');
   if (ya) return ya;
   try {
-    await Schedules.create({ name: 'claves', namespace: NS, target: { topic: 'avisos' }, expression: { type: 'cron', cron: '0 0 1 1 *' }, payload: webpush.generateVAPIDKeys() });
+    await Schedules.create({ name: 'claves', namespace: NS, target: { topic: 'avisos' }, expression: { type: 'cron', cron: '0 0 1 1 *' }, payload: generateVAPIDKeys() });
     await Schedules.disable({ name: 'claves', namespace: NS });
   } catch (e) { if (e?.code !== 'schedule_already_exists') throw e; }
   return leer('claves');
@@ -91,7 +91,7 @@ export function texto(hora, e, hoy) {
 export async function enviar(sub, [title, body]) {
   const k = await claves();
   try {
-    await webpush.sendNotification(sub, JSON.stringify({ title, body }), { TTL: 7200, urgency: 'high', timeout: 8000, vapidDetails: { subject: APP, ...k } });
+    await sendNotification(sub, JSON.stringify({ title, body }), { TTL: 7200, urgency: 'high', timeout: 8000, vapidDetails: { subject: APP, ...k } });
     return true;
   } catch (e) {
     if (e?.statusCode === 404 || e?.statusCode === 410) return false;

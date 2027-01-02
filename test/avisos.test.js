@@ -12,16 +12,17 @@ const S = {
 };
 mock.module('@vercel/schedules', { namedExports: { Schedules: S } });
 mock.module('@vercel/queue', { namedExports: { handleCallback: (f) => f } });
-mock.module('web-push', { defaultExport: { generateVAPIDKeys: () => ({ publicKey: 'pub', privateKey: 'priv' }), sendNotification: async (s, t) => { if (codigo > 299) throw Object.assign(new Error('push'), { statusCode: codigo }); envios.push(JSON.parse(t)); } } });
+const real = await import('web-push');
+mock.module('web-push', { namedExports: { generateVAPIDKeys: real.generateVAPIDKeys, sendNotification: async (s, t, o) => { await real.generateRequestDetails(s, t, o); if (codigo > 299) throw Object.assign(new Error('push'), { statusCode: codigo }); envios.push(JSON.parse(t)); } } });
 const { GET, POST } = await import('../api/avisos.js');
 const { procesar } = await import('../api/enviar.js');
 const { hoyEn, ayerDe, idDe } = await import('../api/_avisos.js');
-const zona = 'America/Argentina/Buenos_Aires', endpoint = 'https://web.push.apple.com/abc', sub = { endpoint, keys: { p256dh: 'x', auth: 'y' } };
+const zona = 'America/Argentina/Buenos_Aires', endpoint = 'https://web.push.apple.com/abc', sub = { endpoint, keys: { p256dh: real.generateVAPIDKeys().publicKey, auth: 'AAAAAAAAAAAAAAAAAAAAAA' } };
 const post = async (b) => { const r = await POST(new Request('http://x', { method: 'POST', body: JSON.stringify(b) })); return [r.status, await r.json()]; };
 const hoy = hoyEn(zona), id = idDe(endpoint), run = (h, t = Date.now()) => procesar({ name: `${id}-${h}`, scheduledAt: new Date(t).toISOString() });
 
 test('flujo completo', async () => {
-  assert.deepEqual(await (await GET()).json(), { clave: 'pub' });
+  assert.equal(Buffer.from((await (await GET()).json()).clave, 'base64url').length, 65);
   assert.equal(db.get('claves').off, true);
   assert.equal((await post({ accion: 'activar', sub: { ...sub, endpoint: 'https://malo.com/a' }, zona }))[0], 400);
   assert.equal((await post({ accion: 'activar', sub, zona: 'Marte/X' }))[0], 400);
