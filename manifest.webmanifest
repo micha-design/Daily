@@ -1,1 +1,1 @@
-{"name": "Daily", "short_name": "Daily", "lang": "es", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#FDFCFC", "theme_color": "#FDFCFC", "icons": [{"src": "icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}
+{"name": "Daily", "short_name": "Daily", "lang": "es", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#FDFCFC", "theme_color": "#FDFCFC", "icons": [{"src": "icono-512-2.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}

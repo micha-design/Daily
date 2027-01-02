@@ -11,8 +11,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Daily">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<link rel="apple-touch-icon" href="icono-180.png">
-<link rel="icon" href="icono-512.png">
+<link rel="apple-touch-icon" href="icono-180-2.png">
+<link rel="icon" href="icono-512-2.png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500&display=swap">
@@ -66,7 +66,8 @@ svg.i{width:18px;height:18px;stroke:currentColor;stroke-width:1.6;stroke-linecap
 #hoy{padding-top:0}
 .portada{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;text-align:center;padding:max(15svh,calc(48px + env(safe-area-inset-top))) 24px calc(44px + env(safe-area-inset-bottom));scroll-snap-align:start}
 .portada .display{margin-top:8px}.portada .aviso{margin:32px 0 0;max-width:280px}
-#dia{display:grid;justify-items:center;gap:clamp(28px,7svh,59px);margin-top:clamp(28px,7.4svh,64px)}
+.racha{height:44px;padding:0 16px;gap:8px;margin-top:8px;font-size:15px}.racha::before{content:"";width:8px;height:8px;border-radius:50%;background:#FF4704}.racha.cero::before{background:#CFC9C2}
+#dia{display:grid;justify-items:center;gap:clamp(24px,6.5svh,56px);margin-top:clamp(12px,3.4svh,32px)}
 #dia .arte{width:min(236px,34svh);aspect-ratio:1}#dia .muestra{font-size:120px}
 #dia .neg{padding:0 24px}
 .bajar{margin-top:auto;padding:24px 16px 12px}
@@ -75,6 +76,7 @@ svg.i{width:18px;height:18px;stroke:currentColor;stroke-width:1.6;stroke-linecap
 @media(prefers-reduced-motion:no-preference){.suave{scroll-behavior:smooth}}
 </style>
 <header class="portada" id="portada"><p class="chico" id="fecha">&nbsp;</p><h1 class="display">Hola michu!</h1>
+<button class="pill racha" id="racha" hidden></button>
 <p class="aviso" id="estado" role="status">Buscando la edición de hoy…</p>
 <div id="dia" hidden></div>
 <a class="chico bajar" href="#hoy" id="bajar" hidden>Scrolleá para ver en feed</a></header>
@@ -107,6 +109,7 @@ svg.i{width:18px;height:18px;stroke:currentColor;stroke-width:1.6;stroke-linecap
 <main id="guardados" class="vista" hidden>
 <header class="cab"><p class="chico" id="total"></p><h1 class="display">Guardados</h1></header>
 <div class="carpetas" id="carpetas"></div>
+<div class="mudanza" id="mudanza" hidden><p class="chico">¿Cambiás de teléfono o reinstalás la app? Llevate tus guardados y tu racha.</p><div><button class="pill lin" id="copiar">Copiar mis datos</button><button class="pill lin" id="pegar">Pegar mis datos</button></div></div>
 </main>
 <main id="carpeta" class="vista" hidden>
 <header class="cab"><a class="pill volver" href="#guardados" aria-label="Volver a Guardados"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a><h1 class="display" id="cnombre"></h1></header>
@@ -123,6 +126,21 @@ svg.i{width:18px;height:18px;stroke:currentColor;stroke-width:1.6;stroke-linecap
 <div class="pie" id="pie">
 <nav class="nav" aria-label="Principal"><a class="pill" href="#hoy">Feed</a><a class="pill" href="#scroll">Scroll</a><a class="pill" href="#guardados">Guardados</a></nav>
 </div>
+<style>
+.mudanza{padding:48px 24px 0;display:grid;gap:16px}.mudanza div{display:flex;flex-wrap:wrap;gap:8px}
+#hoja{border:0;padding:0;margin:auto auto 0;width:100%;max-width:480px;max-height:92vh;max-height:92svh;overflow-y:auto;border-radius:28px 28px 0 0;background:var(--fondo);color:var(--tinta)}#hoja::backdrop{background:rgba(0,0,0,.28)}
+.hc{padding:24px 24px calc(28px + env(safe-area-inset-bottom));display:grid;gap:24px}
+.hc .x{justify-self:end;width:44px;height:44px;border-radius:50%;background:var(--sup);display:grid;place-items:center}
+.num{text-align:center;margin-top:-28px}.num b{display:block;font-weight:300;font-size:96px;line-height:1;letter-spacing:-.05em}
+.sem{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;padding:0;margin:0;list-style:none;text-align:center}.sem i{display:block;width:32px;height:32px;margin:0 auto 6px;border-radius:50%;background:var(--sup)}.sem .si i{background:#FF4704}.sem .hoy i{box-shadow:0 0 0 2px var(--fondo),0 0 0 3.5px #000}
+.av{background:var(--sup);border-radius:24px;padding:20px;display:grid;gap:8px;justify-items:start}.av .pill{margin-top:8px}
+</style>
+<dialog id="hoja" aria-labelledby="hnum"><div class="hc">
+<button class="x" id="cerrar" aria-label="Cerrar"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<div class="num"><b id="hnum"></b><p id="htxt"></p><p class="chico" id="hmax"></p></div>
+<ul class="sem" id="sem"></ul>
+<div class="av"><h2 class="card-t">Avisos</h2><p class="cuerpo" id="avtxt"></p><button class="pill neg" id="avbtn"></button></div>
+</div></dialog>
 <div id="toast" role="status" hidden></div>
 
 <script>
@@ -210,8 +228,59 @@ function pintaGuardados(){
   const id=location.hash.replace('#carpeta-',''),c=CARPETAS.find(x=>x[0]===id);
   if(c){const l=enCarpeta(id);$('cnombre').textContent=c[1];$('cvacia').textContent=l.length?'':'Todavía no guardaste nada acá. Tocá el marcador en cualquier tarjeta.';$('citems').replaceChildren(...l.map(mini))}}
 let vista='hoy',enPortada=true;
+// Racha: cuenta los días en que entró al feed o al scroll.
+const propiaApp=!!document.documentElement.dataset.propia,KV='daily-vistas',KA='daily-avisos',KE='daily-enviado';
+const lee=k=>{try{return localStorage.getItem(k)}catch(e){return null}},pone=(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}};
+const dia=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const mas=(f,n)=>{const [y,m,d]=f.split('-').map(Number);return dia(new Date(y,m-1,d+n,12))};
+const esDia=f=>/^\d{4}-\d\d-\d\d$/.test(f);
+let vistas=new Set();try{vistas=new Set((JSON.parse(lee(KV))||[]).filter(esDia))}catch(e){}
+const racha=()=>{let f=dia(),n=0;if(!vistas.has(f))f=mas(f,-1);while(vistas.has(f)){n++;f=mas(f,-1)}return n};
+const mejor=()=>{let m=0,n=0,p='';for(const f of [...vistas].sort()){n=p&&mas(p,1)===f?n+1:1;m=Math.max(m,n);p=f}return m};
+const dias=n=>n===1?'1 día':n+' días';
+function marcar(){if(!propiaApp||!ed||document.hidden||!(vista==='scroll'||(vista==='hoy'&&!enPortada)))return;
+  if(!vistas.has(dia())){vistas.add(dia());pone(KV,JSON.stringify([...vistas].sort().slice(-800)))}
+  pintaRacha();contarVisto()}
+function pintaRacha(){if(!propiaApp)return;const n=racha(),h=vistas.has(dia()),b=$('racha');b.hidden=false;b.classList.toggle('cero',!h);
+  b.textContent=n?'Racha de '+dias(n):'Empezá tu racha hoy';b.setAttribute('aria-haspopup','dialog');
+  $('hnum').textContent=n;$('htxt').textContent=(n===1?'día seguido':'días seguidos')+(h?'':n?'. Mirá lo de hoy para sumar otro.':'. Mirá lo de hoy y arrancá.');$('hmax').textContent='Tu mejor racha: '+dias(mejor());
+  $('sem').replaceChildren(...[-6,-5,-4,-3,-2,-1,0].map(k=>{const f=mas(dia(),k),[y,m,d]=f.split('-').map(Number),l=el('li','eti'+(vistas.has(f)?' si':'')+(k?'':' hoy'),el('i'),new Date(y,m-1,d).toLocaleDateString('es-AR',{weekday:'short'}).slice(0,2));l.setAttribute('aria-label',new Date(y,m-1,d).toLocaleDateString('es-AR',{weekday:'long'})+(vistas.has(f)?', visto':', sin ver'));return l}))}
+// Avisos
+const puede=()=>'serviceWorker'in navigator&&'PushManager'in window&&'Notification'in window;
+const api=async b=>{const r=await fetch('api/avisos',{method:'POST',body:JSON.stringify(b),keepalive:true});const j=await r.json().catch(()=>({}));if(!r.ok)throw Error(j.error||r.status);return j};
+const ultimo=()=>[...vistas].sort().pop()||'';
+function pintaAvisos(){const b=$('avbtn'),on=lee(KA)&&puede()&&Notification.permission==='granted';b.disabled=false;b.hidden=!puede()||Notification.permission==='denied';
+  b.className='pill '+(on?'lin':'neg');b.textContent=on?'Desactivar avisos':'Activar avisos';
+  $('avtxt').textContent=!puede()?'Para activarlos, abrí Daily desde el ícono de tu pantalla de inicio.':Notification.permission==='denied'?'Están bloqueados. Activalos en Ajustes > Notificaciones > Daily.':on?'Activados. Te aviso a las 10, 14:30, 18:30 y 21 solo si ese día no entraste.':'Te aviso a las 10, 14:30, 18:30 y 21, solo los días que no entres.'}
+async function activarAvisos(){
+  if(await Notification.requestPermission()!=='granted')return;
+  await navigator.serviceWorker.register('sw.js');const reg=await navigator.serviceWorker.ready;
+  const r=await fetch('api/avisos',{cache:'no-store'});if(!r.ok)throw Error('clave');const {clave}=await r.json();
+  const vieja=await reg.pushManager.getSubscription();if(vieja)await vieja.unsubscribe();
+  const s=atob(clave.replace(/-/g,'+').replace(/_/g,'/'));
+  const sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:Uint8Array.from(s,c=>c.charCodeAt(0))});
+  try{await api({accion:'activar',sub:sub.toJSON(),zona:Intl.DateTimeFormat().resolvedOptions().timeZone,visto:ultimo(),racha:racha()})}catch(e){await sub.unsubscribe();throw e}
+  pone(KA,sub.endpoint);pone(KE,vistas.has(dia())?dia():null);toast('Avisos activados')}
+async function apagarAvisos(){await api({accion:'desactivar',endpoint:lee(KA)});pone(KA,null);const reg=await navigator.serviceWorker.getRegistration();await(await reg?.pushManager.getSubscription())?.unsubscribe();toast('Avisos desactivados')}
+let contando=false;
+async function contarVisto(){const e=lee(KA);if(!e||contando||lee(KE)===dia())return;contando=true;
+  try{const r=await api({accion:'visto',endpoint:e,visto:dia(),racha:racha()});if(r.ok)pone(KE,dia());else pone(KA,null)}catch(x){}finally{contando=false}}
+if(propiaApp){
+  $('racha').onclick=()=>{pintaRacha();pintaAvisos();$('hoja').showModal()};$('cerrar').onclick=()=>$('hoja').close();
+  $('hoja').onclick=e=>{if(e.target===$('hoja'))$('hoja').close()};
+  $('avbtn').onclick=async()=>{const b=$('avbtn'),on=b.classList.contains('lin');b.disabled=true;b.textContent='Un segundo…';try{await(on?apagarAvisos():activarAvisos())}catch(e){toast('No se pudo. Probá de nuevo en un rato.')}pintaAvisos()};
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden){pintaRacha();marcar()}});
+  // Mudanza: guardados y racha en un texto que se copia y se pega.
+  $('mudanza').hidden=false;
+  $('copiar').onclick=()=>{const b=new TextEncoder().encode(JSON.stringify({g:JSON.parse(lee('daily-guardados')||'{}'),v:[...vistas]}));let t='';for(const x of b)t+=String.fromCharCode(x);copiar('DAILY:'+btoa(t),'Datos copiados')};
+  $('pegar').onclick=async()=>{try{const t=(await navigator.clipboard.readText()).trim();if(!t.startsWith('DAILY:'))throw 0;
+    const d=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(t.slice(6)),c=>c.charCodeAt(0)))),g=JSON.parse(lee('daily-guardados')||'{}');
+    for(const [k,i] of Object.entries(d.g||{}))if(/^[a-z0-9-]+$/.test(k)&&TIPOS[i?.tipo])g[k]={...i,id:k};
+    for(const f of d.v||[])if(esDia(f)&&f<=dia())vistas.add(f);
+    localStorage.setItem('daily-guardados',JSON.stringify(g));pone(KV,JSON.stringify([...vistas].sort()));location.reload()}catch(e){toast('No encontré datos de Daily para pegar.')}};
+}
 // La barra aparece recién al bajar de la portada.
-const barra=()=>{$('pie').hidden=vista==='scroll'||(vista==='hoy'&&enPortada)};
+const barra=()=>{$('pie').hidden=vista==='scroll'||(vista==='hoy'&&enPortada);marcar()};
 new IntersectionObserver(e=>{enPortada=e[0].isIntersecting;barra()},{threshold:.5}).observe($('portada'));
 const delDia=()=>de('branding').find(i=>i.foto||i.img)||de('branding')[0]||ed?.items?.[0];
 function pintaDia(){const it=delDia();if(!it)return;
@@ -228,7 +297,7 @@ function ruta(){
   if(h==='hoy')$('inicio').scrollIntoView();else scrollTo(0,0)}
 function edicion(d){const otra=ed&&ed.fecha!==d.fecha;ed=d;$('estado').hidden=true;
   const [y,m,dd]=texto(d.fecha).split('-').map(Number);const f=new Date(y,m-1,dd).toLocaleDateString('es-AR',{weekday:'long',day:'numeric',month:'long'}).replace(',','');
-  $('fecha').textContent=f[0].toUpperCase()+f.slice(1);pintaHoy();pintaDia();mezclar(delDia()?.id);if(otra){history.replaceState(null,'',location.pathname);ruta()}}
+  $('fecha').textContent=f[0].toUpperCase()+f.slice(1);pintaHoy();pintaDia();mezclar(delDia()?.id);marcar();if(otra){history.replaceState(null,'',location.pathname);ruta()}}
 $('mezclar').onclick=()=>mezclar();
 for(const a of document.querySelectorAll('a[href="#hoy"]'))a.addEventListener('click',e=>{if(vista!=='hoy')return;e.preventDefault();history.replaceState(null,'','#hoy');document.documentElement.classList.add('suave');$('inicio').scrollIntoView();setTimeout(()=>document.documentElement.classList.remove('suave'),900)});
 addEventListener('hashchange',ruta);pintaGuardados();ruta();
@@ -240,7 +309,10 @@ async function propia(){
   const graba=()=>localStorage.setItem(K,JSON.stringify(g));
   db={doc:p=>{const id=p.split('/')[1];return{set:async d=>{g[id]=d;graba()},delete:async()=>{delete g[id];graba()}}}};
   let ver='';const carga=async()=>{try{const x=await(await fetch('datos/ultima.json?'+Date.now(),{cache:'no-store'})).json(),j=JSON.stringify(x);if(j!==ver){ver=j;edicion(x)}}catch(e){if(!ed)$('estado').textContent='No se pudo cargar la edición. Revisá tu conexión.'}};
-  document.addEventListener('visibilitychange',()=>{if(!document.hidden)carga()});refrescar();carga()}
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)carga()});
+  // Los días en que guardó algo también cuentan como vistos.
+  for(const i of Object.values(g)){const d=new Date(i?.guardado);if(!isNaN(d))vistas.add(dia(d))}
+  pintaRacha();refrescar();carga()}
 (async()=>{
   if(document.documentElement.dataset.propia)return propia();
   const lento=setTimeout(()=>{if(!ed)$('estado').textContent='Está tardando más de lo normal. Revisá tu conexión y que hayas entrado con tu cuenta de Claude.'},10000);

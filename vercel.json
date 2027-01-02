@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/enviar.js": {
+      "experimentalTriggers": [{ "type": "queue/v2beta", "topic": "avisos" }]
+    }
+  }
+}
