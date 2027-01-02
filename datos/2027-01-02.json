@@ -1,0 +1,85 @@
+{
+ "fecha": "2027-01-02",
+ "items": [
+  {
+   "id": "antonenko-ohmybrand",
+   "tipo": "branding",
+   "titulo": "Antonenko, un vino para jugar a la batalla naval",
+   "bajada": "Ohmybrand hizo la etiqueta como hoja cuadriculada: las gemas son los barcos y los aciertos se marcan con birome en la botella.",
+   "marca": "Antonenko",
+   "estudio": "Ohmybrand Studio",
+   "fuente": "DIELINE",
+   "url": "https://thedieline.com/ohmybrand-studio-gave-antonenko-a-wine-label-you-can-actually-play/",
+   "foto": "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/12/SnapInsta.to_940836119_18402078724165469_6446618784260521867_n.jpg"
+  },
+  {
+   "id": "jurabein-studio-pistache",
+   "tipo": "branding",
+   "titulo": "Jurabein, medias con una abuela tejedora en la caja",
+   "bajada": "Studio Pistache llevó el tejido del Himachal Pradesh a tubos llenos de color, con la abuela ilustrada en blanco y negro.",
+   "marca": "Jurabein",
+   "estudio": "Studio Pistache",
+   "fuente": "Abduzeedo",
+   "url": "https://abduzeedo.com/jurabein-illustrated-packaging-design-studio-pistache",
+   "foto": "https://cms.abduzeedo.com/sites/default/files/originals/hero_jurabein-packaging-world.jpg"
+  },
+  {
+   "id": "grete-stern",
+   "tipo": "disenador",
+   "titulo": "Grete Stern",
+   "bajada": "De la Bauhaus a Buenos Aires: fotomontó los sueños de las lectoras de Idilio. Elberfeld, 1904 – Buenos Aires, 1999.",
+   "fuente": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Grete_Stern",
+   "cta": "Conocer su historia",
+   "arte": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 560\" preserveAspectRatio=\"xMidYMid slice\" fill=\"none\"><rect width=\"358\" height=\"560\" fill=\"#F5F3F1\"/><path d=\"M36 70H206V330H36Z\" fill=\"#1C1B1A\"/><path d=\"M206 130H322V330H206Z\" fill=\"#B9B2A7\"/><path d=\"M36 330L206 130V330Z\" fill=\"#6B655E\"/><path d=\"M206 130A100 100 0 0 1 206 330Z\" fill=\"#D8402B\"/><path d=\"M206 180A50 50 0 0 0 206 280Z\" fill=\"#F5F3F1\"/><path d=\"M36 330H322V372H36Z\" fill=\"#E3B23C\"/><path d=\"M92 372H150V500H92Z\" fill=\"#1C1B1A\"/><path d=\"M150 500L266 372H322L206 500Z\" fill=\"#8C857B\"/><path d=\"M36 500H322\" stroke=\"#1C1B1A\" stroke-width=\"8\"/><path d=\"M60 94H182M60 112H182M60 130H150\" stroke=\"#F5F3F1\" stroke-width=\"5\"/><path d=\"M232 70L322 106\" stroke=\"#1C1B1A\" stroke-width=\"8\"/></svg>"
+   }
+  },
+  {
+   "id": "jitter-opus-sonnet-56",
+   "tipo": "herramienta",
+   "titulo": "Jitter actualiza la IA que anima por vos",
+   "bajada": "Suma Opus 5.6 y Sonnet 5.6 para crear motion y shaders, y ahora también podés ajustar el espacio entre párrafos.",
+   "marca": "Jitter",
+   "estudio": "Jitter",
+   "fuente": "Jitter",
+   "url": "https://jitter.video/changelog/2026-12-22-opus-5-6-sonnet-5-6",
+   "cta": "Ver novedad"
+  },
+  {
+   "id": "unbounded",
+   "tipo": "tipografia",
+   "titulo": "Unbounded",
+   "bajada": "Una sans ancha y redondeada, con pesos de fina a negra. Va bien en logos, títulos cortos y placas de reels.",
+   "fuente": "Gratis en Google Fonts",
+   "url": "https://fonts.google.com/specimen/Unbounded",
+   "cta": "Ver la fuente",
+   "arte": {
+    "fuente": "Unbounded",
+    "muestra": "Ag"
+   }
+  },
+  {
+   "id": "paleta-zafiro-rubi-esmeralda",
+   "tipo": "paleta",
+   "titulo": "Zafiro, rubí, esmeralda y papel",
+   "bajada": "Una interpretación de las gemas que Ohmybrand puso sobre papel cuadriculado en los vinos Antonenko.",
+   "colores": [
+    "#1D3FA8",
+    "#B3123A",
+    "#0B7A55",
+    "#F4F1E8"
+   ]
+  },
+  {
+   "id": "guia-cuanto-cobran-creativos",
+   "tipo": "lectura",
+   "titulo": "Cuánto cobran otros creativos por proyecto",
+   "bajada": "Tres ilustradores explican cómo calculan su tarifa. Es de 2021: mirá el método más que los montos.",
+   "marca": "Tarifas",
+   "fuente": "Creative Lives in Progress",
+   "url": "https://creativelivesinprogress.com/articles/the-next-generation-creatives-share-what-they-actually-charge-for-projects",
+   "cta": "Leer la guía"
+  }
+ ]
+}
